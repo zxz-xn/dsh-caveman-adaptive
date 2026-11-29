@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="636" viewBox="0 0 980 636" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="32" y="46" font-size="25" font-weight="700" fill="#111">Caveman on/off: output token savings</text>
+<text x="32" y="74" font-size="14" fill="#666">Same model, same prompts; only the voice differs. tiktoken o200k_base.</text>
+<text x="32" y="94" font-size="13" fill="#8a8a8a">Green = mostly filler removed · amber = code-heavy · red = formal text (caveman must fall back to full prose)</text>
+<text x="32" y="134" font-size="16" font-weight="600" fill="#1c1c1c">P1 Concept explanation</text>
+<text x="32" y="154" font-size="13" fill="#888">database index</text>
+<rect x="268" y="120" width="592" height="26" rx="6" fill="#eef1f5"/>
+<rect x="268" y="120" width="504.4" height="26" rx="6" fill="#2e9e5b"/>
+<text x="782.4" y="139" font-size="15" font-weight="700" fill="#1c1c1c">85.2%</text>
+<text x="948" y="139" font-size="12" fill="#666" text-anchor="end">311 to 46 tok</text>
+<text x="32" y="208" font-size="16" font-weight="600" fill="#1c1c1c">P2 Step-by-step ops</text>
+<text x="32" y="228" font-size="13" fill="#888">find/kill port 80</text>
+<rect x="268" y="194" width="592" height="26" rx="6" fill="#eef1f5"/>
+<rect x="268" y="194" width="412.1" height="26" rx="6" fill="#3d8bd4"/>
+<text x="690.1" y="213" font-size="15" font-weight="700" fill="#1c1c1c">69.6%</text>
+<text x="948" y="213" font-size="12" fill="#666" text-anchor="end">204 to 62 tok</text>
+<text x="32" y="282" font-size="16" font-weight="600" fill="#1c1c1c">P3 Code fix</text>
+<text x="32" y="302" font-size="13" fill="#888">off-by-one bug</text>
+<rect x="268" y="268" width="592" height="26" rx="6" fill="#eef1f5"/>
+<rect x="268" y="268" width="230.9" height="26" rx="6" fill="#e0a020"/>
+<text x="508.9" y="287" font-size="15" font-weight="700" fill="#1c1c1c">39.0%</text>
+<text x="948" y="287" font-size="12" fill="#666" text-anchor="end">182 to 111 tok</text>
+<text x="32" y="356" font-size="16" font-weight="600" fill="#1c1c1c">P4 Troubleshooting</text>
+<text x="32" y="376" font-size="13" fill="#888">No module named requests</text>
+<rect x="268" y="342" width="592" height="26" rx="6" fill="#eef1f5"/>
+<rect x="268" y="342" width="392.7" height="26" rx="6" fill="#3d8bd4"/>
+<text x="670.7" y="361" font-size="15" font-weight="700" fill="#1c1c1c">66.3%</text>
+<text x="948" y="361" font-size="12" fill="#666" text-anchor="end">199 to 67 tok</text>
+<text x="32" y="430" font-size="16" font-weight="600" fill="#1c1c1c">P5 Comparison</text>
+<text x="32" y="450" font-size="13" fill="#888">REST vs GraphQL</text>
+<rect x="268" y="416" width="592" height="26" rx="6" fill="#eef1f5"/>
+<rect x="268" y="416" width="400.5" height="26" rx="6" fill="#3d8bd4"/>
+<text x="678.5" y="435" font-size="15" font-weight="700" fill="#1c1c1c">67.6%</text>
+<text x="948" y="435" font-size="12" fill="#666" text-anchor="end">68 to 22 tok</text>
+<text x="32" y="504" font-size="16" font-weight="600" fill="#1c1c1c">P6 Formal email</text>
+<text x="32" y="524" font-size="13" fill="#888">delay apology</text>
+<rect x="268" y="490" width="592" height="26" rx="6" fill="#eef1f5"/>
+<rect x="268" y="490" width="137.4" height="26" rx="6" fill="#d0533d"/>
+<text x="415.4" y="509" font-size="15" font-weight="700" fill="#1c1c1c">23.2%</text>
+<text x="948" y="509" font-size="12" fill="#666" text-anchor="end">280 to 215 tok</text>
+<line x1="32" y1="572" x2="948" y2="572" stroke="#e3e7ec"/>
+<text x="32" y="602" font-size="16" font-weight="700" fill="#111">Total (6 tasks)</text>
+<text x="268" y="602" font-size="15" fill="#333">1244 tok to 523 tok</text>
+<text x="948" y="602" font-size="17" font-weight="700" fill="#2e9e5b" text-anchor="end">saved 58.0%</text>
+</svg>

@@ -12,6 +12,8 @@ Hard red lines in every tier: code, commands, paths, numbers and error strings s
 
 Derived from [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (Apache-2.0). See [NOTICE.md](NOTICE.md).
 
+![Token savings per task type](assets/token-comparison.svg)
+
 ## Why this fork exists
 
 Plain caveman compresses *everything*, including `sudo` hints, risk warnings, diagnostic steps and complexity reasoning. Measured on 6 task types (same model, same prompts, voice as the only variable):
@@ -63,6 +65,7 @@ skills/caveman/README.md             human-facing summary
 agent-instructions/CAVEMAN-block.md  AGENTS.md block, default-on
 docs/redesign.md                     design rationale and tier table
 docs/benchmark.md                    on/off comparison numbers
+assets/token-comparison.svg          per-task savings chart (GitHub renders SVG)
 scripts/                             install / disable-elsewhere / revert
 ```
 

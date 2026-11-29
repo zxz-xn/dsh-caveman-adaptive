@@ -4,6 +4,8 @@
 
 计数口径：tiktoken `o200k_base`，另附字符数与 `chars/4` 启发式对照。
 
+![Tokenizer comparison](assets/token-comparison.svg)
+
 | 任务 | Normal tok | Caveman tok | 省 % |
 |---|---:|---:|---:|
 | P1 概念解释（数据库索引） | 311 | 46 | 85.2% |
@@ -15,6 +17,8 @@
 | **合计** | **1244** | **523** | **58.0%** |
 
 三口径一致：字符省 55.0%，`o200k` 省 58.0%，`cl100k` 省 58.9%。
+
+> 注：图与表共用同一份计数结果。图中 `to` 表示 `normal → caveman`。
 
 ## 关键事实：省下的不全是水
 
@@ -29,9 +33,7 @@
 ## 复现
 
 ```powershell
-# 需要 tiktoken
 pip install tiktoken
+# 用 benchmarks 下的两个答案文件，按 ## P1…P6 分节统计
 python count.py
 ```
-
-`count.py` 读取 `answers/normal.md`、`answers/caveman.md`（按 `## P1`…`## P6` 分节），输出逐条与合计。
